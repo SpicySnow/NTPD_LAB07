@@ -1,0 +1,12 @@
+[project]
+name = "ntpd-lab07"
+version = "0.1.0"
+description = "Laboratorium 07 - Monitoring modelu ML z Evidently"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "evidently>=0.7,<0.8",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+]

@@ -1,0 +1,44 @@
+{
+  "random_state": 122331,
+  "reference_shape": [
+    700,
+    8
+  ],
+  "production_shape": [
+    350,
+    8
+  ],
+  "reference_metrics": {
+    "accuracy": 0.9643,
+    "precision": 0.9654,
+    "recall": 0.9626
+  },
+  "production_metrics": {
+    "accuracy": 0.3857,
+    "precision": 0.3778,
+    "recall": 0.3977
+  },
+  "accuracy_drop": 0.5786,
+  "drifted_features": [
+    {
+      "feature": "feature_3",
+      "reference_mean": -0.7271,
+      "production_mean": 0.1095,
+      "mean_shift_in_std": 0.5222
+    },
+    {
+      "feature": "feature_4",
+      "reference_mean": 0.7393,
+      "production_mean": -0.3473,
+      "mean_shift_in_std": 0.681
+    },
+    {
+      "feature": "feature_5",
+      "reference_mean": 0.6651,
+      "production_mean": -0.3633,
+      "mean_shift_in_std": 0.6336
+    }
+  ],
+  "data_drift_report": "reports/data_drift_report.html",
+  "classification_quality_report": "reports/classification_quality_report.html"
+}
